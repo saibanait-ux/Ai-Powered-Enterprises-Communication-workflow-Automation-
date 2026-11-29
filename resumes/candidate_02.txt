@@ -1,0 +1,19 @@
+Name: Kabir Verma
+
+Role: Junior Software Developer
+
+Experience: 1 year of experience
+
+Skills:
+Python
+SQL
+Git
+Flask
+Excel
+
+Projects:
+Student Record Application
+CSV Cleaning Automation
+
+Education:
+BCA
