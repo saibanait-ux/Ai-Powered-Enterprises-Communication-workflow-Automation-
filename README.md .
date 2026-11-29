@@ -1,0 +1,101 @@
+# 📄 Automated Resume Screening Tool
+
+### AI-Assisted Resume Analysis and Candidate Ranking System
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![NLP](https://img.shields.io/badge/NLP-TF--IDF-orange)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
+![Status](https://img.shields.io/badge/Project-Completed-success)
+
+## 1. Project Overview
+
+The Automated Resume Screening Tool is a Python-based
+HR technology prototype that helps recruiters compare
+candidate resumes against job descriptions.
+
+It extracts resume text, identifies required skills,
+calculates matching scores, ranks candidate profiles,
+and generates CSV screening reports.
+
+## 2. Problem Statement
+
+Recruiters often receive many resumes for a single job.
+Manually reviewing every resume can be time-consuming.
+
+This project demonstrates how Python and Natural
+Language Processing can assist with organizing and
+comparing candidate information.
+
+## 3. Industry Relevance
+
+- Human Resource Management
+- Recruitment Automation
+- Applicant Tracking Systems
+- HR Analytics
+- Talent Acquisition
+- Artificial Intelligence
+
+## 4. Features
+
+- PDF resume extraction
+- DOCX resume extraction
+- TXT resume processing
+- Text cleaning
+- Required skill identification
+- Job description matching
+- TF-IDF vectorization
+- Cosine similarity
+- Weighted matching scores
+- Candidate ranking
+- Recruiter review categories
+- CSV report generation
+- Streamlit dashboard
+
+## 5. Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| Pandas | Data processing |
+| NumPy | Numerical operations |
+| pdfplumber | PDF extraction |
+| python-docx | DOCX extraction |
+| Scikit-learn | NLP similarity |
+| Streamlit | Dashboard |
+| CSV | Report generation |
+
+## 6. Project Architecture
+
+1. Resume and job description input
+2. Resume text extraction
+3. Text cleaning
+4. Required skill identification
+5. TF-IDF vectorization
+6. Cosine similarity calculation
+7. Weighted score calculation
+8. Candidate ranking
+9. Review categorization
+10. CSV report generation
+
+### Matching Formula
+
+Overall Score =
+(0.60 × Skill Coverage) +
+(0.30 × Text Similarity) +
+(0.10 × Experience Score)
+
+## 7. Folder Structure
+
+```text
+Automated-Resume-Screening-Tool/
+├── resumes/
+├── data/
+├── src/
+├── dashboard/
+├── outputs/
+├── images/
+├── docs/
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
