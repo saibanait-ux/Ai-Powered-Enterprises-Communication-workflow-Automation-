@@ -1,0 +1,29 @@
+JOB TITLE: Python Developer
+
+JOB DESCRIPTION:
+
+We are looking for a Python Developer
+to develop and maintain data-driven applications.
+
+REQUIRED SKILLS:
+
+Python
+SQL
+Pandas
+NumPy
+Machine Learning
+FastAPI
+Git
+
+MINIMUM EXPERIENCE:
+
+1 year
+
+RESPONSIBILITIES:
+
+Develop Python applications.
+Work with SQL databases.
+Build data processing solutions.
+Develop APIs.
+Maintain software projects.
+Analyze and clean datasets.
