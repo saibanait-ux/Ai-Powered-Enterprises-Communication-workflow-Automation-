@@ -1,0 +1,19 @@
+Name: Rohan Singh
+
+Role: Software Developer
+
+Experience: 6 months of experience
+
+Skills:
+HTML
+CSS
+JavaScript
+Git
+Python
+
+Projects:
+Personal Portfolio Website
+Basic Web Application
+
+Education:
+BSc Information Technology
