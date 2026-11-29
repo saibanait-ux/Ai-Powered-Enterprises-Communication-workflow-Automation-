@@ -1,0 +1,23 @@
+Name: Nisha Rao
+
+Role: Machine Learning Developer
+
+Experience: 3 years of experience
+
+Skills:
+Python
+SQL
+Pandas
+NumPy
+Machine Learning
+Scikit-learn
+Git
+FastAPI
+
+Projects:
+Customer Prediction Model
+Machine Learning API
+Data Analysis Dashboard
+
+Education:
+MSc Computer Science
