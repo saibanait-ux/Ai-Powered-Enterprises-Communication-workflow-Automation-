@@ -1,0 +1,21 @@
+Name: Aarav Sharma
+
+Role: Python Developer
+
+Experience: 2 years of experience
+
+Skills:
+Python
+SQL
+Pandas
+NumPy
+Machine Learning
+FastAPI
+Git
+
+Projects:
+Sales Analytics Dashboard
+Inventory Management API
+
+Education:
+BSc Computer Science
