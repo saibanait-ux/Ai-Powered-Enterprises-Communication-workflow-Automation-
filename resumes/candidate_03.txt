@@ -1,0 +1,21 @@
+Name: Meera Patel
+
+Role: Data Analyst
+
+Experience: 2 years of experience
+
+Skills:
+Python
+Pandas
+NumPy
+Excel
+SQL
+Data Visualization
+Machine Learning
+
+Projects:
+Customer Churn Analysis
+Sales Reporting Dashboard
+
+Education:
+MSc Data Science
