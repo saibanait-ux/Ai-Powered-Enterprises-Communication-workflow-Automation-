@@ -1,0 +1,13 @@
+{
+  "job_title": "Python Developer",
+  "required_skills": [
+    "Python",
+    "SQL",
+    "Pandas",
+    "NumPy",
+    "Machine Learning",
+    "FastAPI",
+    "Git"
+  ],
+  "minimum_experience": 1
+}
